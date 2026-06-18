@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($key = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFndmVkbHBsbnRuYXB0dHphd3dpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODAyODU2MjAsImV4cCI6MjA5NTg2MTYyMH0.cTkrVaZiR4C7n_EslbLH5sd98DK1SuPOUw--ENzzlFY'; $h = @{ apikey = $key; Authorization = \"Bearer $key\"; 'Content-Type'='application/json'; Prefer='return=representation' }; $body = '{\"username\":\"__synctest__\",\"password\":\"x\",\"name\":\"Sync Test\",\"role\":\"worker\",\"status\":\"inactive\"}'; try { $r = Invoke-RestMethod -Method Post -Uri 'https://qgvedlplntnapttzawwi.supabase.co/rest/v1/lead_workers' -Headers $h -Body $body; \"INSERT OK:\"; $r | ConvertTo-Json; $del = Invoke-RestMethod -Method Delete -Uri 'https://qgvedlplntnapttzawwi.supabase.co/rest/v1/lead_workers?username=eq.__synctest__' -Headers $h; \"DELETE OK \\(cleanup done\\)\" } catch { \"INSERT BLOCKED: \" + $_.Exception.Message; $_.ErrorDetails.Message })",
+      "PowerShell(cd \"C:\\\\Users\\\\hazir\\\\OneDrive\\\\Desktop\\\\Dushaj\\\\dushaj-crm\"; if \\(-not \\(Test-Path node_modules/.bin/vite\\)\\) { npm install 2>&1 | Select-Object -Last 3 }; npm run build 2>&1 | Select-String -Pattern \"built in|error|Error|transformed\" | Select-Object -First 10)",
+      "PowerShell(cd \"C:\\\\Users\\\\hazir\\\\OneDrive\\\\Desktop\\\\MEILeads\\\\mei-leads\"; \"local: \" + \\(git config --local user.email\\); \"global: \" + \\(git config --global user.email\\))"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\hazir\\OneDrive\\Desktop\\MEILeads\\mei-leads\\src"
+    ]
+  }
+}

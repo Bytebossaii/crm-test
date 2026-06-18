@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+    <title>MEI Financial Services — Operations Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+    <style>
+      /* Mobile responsive overrides */
+      @media(max-width:768px){
+        #mobile-topbar{display:flex!important}
+        #main-pad{padding:0.75rem!important}
+        #page-header{display:none!important}
+        .grid-2{grid-template-columns:1fr!important}
+      }
+      @media(max-width:480px){
+        input,select,textarea{font-size:16px!important} /* prevents iOS zoom */
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
